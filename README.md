@@ -1,6 +1,8 @@
-# Halo, saya Risuu! 👋
+<h1 align="center">Halo, saya Risuu! 👋</h1>
 
-### Backend Developer in Progress
+<p align="center">
+  Backend Developer in Progress
+</p>
 
 ## Tentang Saya
 
