@@ -14,15 +14,33 @@
 
 </div>
 
-## Tentang Saya
+<p align="center">
+  I'm building my software engineering skills with a focus on
+  backend development using Java and Spring Boot.
+</p>
 
-- Saya sedang mempelajari backend development menggunakan Spring Boot.
-- Saya tertarik mendalami dunia backend dan berencana memperluas kemampuan ke frontend.
-- Saat ini saya sedang mengembangkan kemampuan dalam Spring Boot, Docker, REST API, dan problem solving melalui NeetCode.
+<h2 align="center">GitHub Stats</h2>
 
-## Teknologi yang Saya Pelajari
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=mrrisuu&show_icons=true&theme=dark"
+    alt="GitHub Stats"
+  />
 
-- Python
-- Java
-- Spring Boot
-- PostgreSQL
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrrisuu&layout=compact&theme=dark"
+    alt="Top Languages"
+  />
+</div>
+
+<h2 align="center">Let's Connect</h2>
+
+<p align="center">
+  <a href="www.linkedin.com/in/mfarizramaldi">
+    LinkedIn
+  </a>
+  |
+  <a href="https://github.com/mrrisuu">
+    GitHub
+  </a>
+</p>
