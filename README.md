@@ -44,3 +44,14 @@
     GitHub
   </a>
 </p>
+
+<h2 align="center">Languages & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" />
+</p>
