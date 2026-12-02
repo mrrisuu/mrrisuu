@@ -22,8 +22,9 @@
 <h2 align="center">GitHub Stats</h2>
 
 <div align="center">
+
   <img
-    src="https://github-readme-stats.vercel.app/api?username=mrrisuu&show_icons=true&theme=dark"
+    src="https://github-stats-extended.vercel.app/api?username=mrrisuu&show_icons=true&theme=dark"
     alt="GitHub Stats"
   />
 
