@@ -29,9 +29,10 @@
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrrisuu&layout=compact&theme=dark"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrrisuu&layout=compact&theme=dark"
     alt="Top Languages"
   />
+
 </div>
 
 <h2 align="center">Let's Connect</h2>
