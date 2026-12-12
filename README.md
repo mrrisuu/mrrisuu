@@ -8,7 +8,10 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=mrrisuu&label=Profile%20views&color=555555&style=for-the-badge" alt="Profile views" />
+<img
+  src="https://komarev.com/ghpvc/?username=mrrisuu&label=Profile+views&color=555555&style=for-the-badge"
+  alt="Profile views"
+/>
 <img src="https://img.shields.io/github/followers/mrrisuu?label=Followers&style=for-the-badge&logo=github&color=333333" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/mrrisuu?label=Stars&style=for-the-badge&logo=github&color=555555" alt="GitHub stars" />
 
